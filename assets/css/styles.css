@@ -545,7 +545,7 @@ svg{ display:block; flex-shrink:0; }
 .contato-main .lead{ margin-top:28px; color:var(--muted); max-width:46ch; }
 .cta-actions{ margin-top:40px; }
 
-.cta-docs{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; max-width:560px; }
+.cta-docs{ display:grid; grid-template-columns:1fr 1fr; gap:10px; margin-top:14px; max-width:560px; scroll-margin-top:110px; }
 .doc-link{ display:flex; align-items:center; gap:14px; padding:16px 18px; border:1px solid var(--line-2); background:rgba(11,11,12,.4); transition:border-color .25s ease, background .25s ease; }
 .doc-link:hover{ border-color:var(--ink); background:rgba(242,239,234,.06); }
 .doc-ico{ font-size:10px; font-weight:700; letter-spacing:.08em; color:var(--accent); border:1px solid var(--accent); padding:6px 6px; line-height:1; }
