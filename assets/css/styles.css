@@ -604,3 +604,31 @@ svg{ display:block; flex-shrink:0; }
 .lightbox.open{ opacity:1; visibility:visible; }
 .lightbox img{ max-width:100%; max-height:100%; object-fit:contain; }
 .lightbox-close{ position:absolute; top:18px; right:22px; font-size:40px; line-height:1; color:var(--ink); width:48px; height:48px; }
+
+/* ===== Ajustes mobile (dez/2026) ===== */
+@media (max-width:600px){
+  .section{ padding:60px 0; }
+  /* hero: texto sempre legivel sobre a foto */
+  .hero-shade{ background:linear-gradient(180deg, rgba(11,11,12,.6) 0%, rgba(11,11,12,.72) 18%, rgba(11,11,12,.9) 40%, rgba(11,11,12,.96) 70%, #0b0b0c 100%); }
+  .hero-proof{ color:#cfcac3; font-size:14px; }
+  /* trajetoria: artistas como etiquetas, eventos compactos */
+  .credits{ gap:36px; }
+  .credit-list.big{ display:flex; flex-wrap:wrap; gap:8px; }
+  .credit-list.big li{ min-height:0; padding:9px 12px; border:1px solid var(--line); border-radius:999px; font-size:14px; line-height:1; }
+  .credit-list.venues li{ min-height:48px; }
+  .credit-list.venues b{ font-size:15px; }
+  .credit-list.venues span{ font-size:12px; }
+  .credits-more{ margin-top:28px; }
+  .strip{ margin-top:48px; }
+  .strip-track img{ height:180px; }
+  /* galeria em grade 2x3 */
+  .gal-grid{ grid-template-columns:1fr 1fr; gap:8px; }
+  .gal-item, .g1, .g3, .g4{ grid-column:auto !important; aspect-ratio:1/1 !important; }
+  /* diferenciais e processo mais enxutos */
+  .dif-list li{ padding:22px 0; }
+  .dif-list p{ font-size:15px; line-height:1.6; }
+  /* areas de toque maiores */
+  .srv-link{ display:inline-flex; align-items:center; min-height:44px; padding-top:12px; }
+  .contact-list a{ display:inline-block; padding:6px 0; font-size:15px; }
+  .footer-social a{ display:inline-flex; align-items:center; min-height:44px; }
+}
