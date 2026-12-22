@@ -19,7 +19,7 @@
 <link rel="icon" type="image/png" href="assets/img/logo-emblem-black.png" media="(prefers-color-scheme: light)">
 <link rel="icon" type="image/png" href="assets/img/logo-emblem-white.png" media="(prefers-color-scheme: dark)">
 <link rel="preload" href="assets/fonts/Archivo-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/styles.css?v=20261207c">
+<link rel="stylesheet" href="assets/css/styles.css?v=20261222b">
 </head>
 <body>
 
@@ -35,7 +35,7 @@
       <a href="#trajetoria" class="nav-link">Trajetória</a>
       <a href="#servicos" class="nav-link">Serviços</a>
       <a href="#galeria" class="nav-link">Galeria</a>
-      <a href="#video" class="nav-link">Vídeo</a>
+      <a href="#aftermovies" class="nav-link">Aftermovies</a>
       <a href="#contato" class="nav-link">Contato</a>
     </nav>
 
@@ -55,6 +55,7 @@
       <a href="#servicos" class="nav-link">Serviços</a>
       <a href="#galeria" class="nav-link">Galeria</a>
       <a href="#video" class="nav-link">Vídeo</a>
+      <a href="#aftermovies" class="nav-link">Aftermovies</a>
       <a href="#instagram" class="nav-link">Instagram</a>
       <a href="#depoimentos" class="nav-link">Depoimentos</a>
       <a href="#contato" class="nav-link">Contato</a>
@@ -338,12 +339,113 @@
       <a href="https://soundcloud.com/matsukasdj/tracks" target="_blank" rel="noopener" class="link-card">
         <span class="lc-t">Sets completos</span><span class="lc-s">SoundCloud</span><span class="lc-arrow">↗</span>
       </a>
-      <a href="https://drive.google.com/drive/folders/1-4yqXvgHiDzOvxZy8cGF80CT3FMaTFwS?usp=drive_link" target="_blank" rel="noopener" class="link-card">
-        <span class="lc-t">Aftermovies</span><span class="lc-s">Mais vídeos completos</span><span class="lc-arrow">↗</span>
+      <a href="#aftermovies" class="link-card">
+        <span class="lc-t">Aftermovies</span><span class="lc-s">Vídeos oficiais dos eventos</span><span class="lc-arrow">↓</span>
       </a>
       <a href="https://www.instagram.com/matsukasdj/" target="_blank" rel="noopener" class="link-card">
         <span class="lc-t">Bastidores</span><span class="lc-s">@matsukasdj</span><span class="lc-arrow">↗</span>
       </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AFTERMOVIES ============ -->
+<section id="aftermovies" class="section aftermovies">
+  <div class="container">
+    <div class="sec-head sec-head-row">
+      <div>
+        <p class="label reveal">07 — Aftermovies</p>
+        <h2 class="h2 reveal">A festa vista de <em>dentro</em>.</h2>
+      </div>
+      <p class="sec-note reveal">Vídeos oficiais dos eventos · dê o play aqui mesmo</p>
+    </div>
+
+    <div class="am-feature reveal">
+      <div class="insta-video-frame am-feature-frame" id="am-feature" data-video="assets/video/am-resenha-do-tsukas-3.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie oficial da Resenha do Tsukas 3.0">
+        <img src="assets/img/am-resenha-do-tsukas-3.jpg" class="video-cover" alt="Aftermovie oficial da Resenha do Tsukas 3.0" loading="lazy" width="720" height="1280">
+        <span class="video-shade"></span>
+        <span class="play-btn"><svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        <span class="am-badge">Novo</span>
+      </div>
+      <div class="am-feature-txt">
+        <p class="am-kicker">Em destaque · Aftermovie oficial</p>
+        <h3 class="am-title">Resenha do Tsukas <em>3.0</em></h3>
+        <p class="am-meta">Edição Fim de Ano · Bday Matsukas</p>
+        <p class="body">A festa própria do Matsukas fechando 2026: pista cheia do começo ao fim, amigos em volta da cabine e o clima de resenha que dá nome ao projeto.</p>
+        <div class="am-actions">
+          <button type="button" class="btn btn-accent btn-lg" data-play="am-feature">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            Assistir o aftermovie
+          </button>
+          <span class="am-dur">3 min</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="am-more-head reveal">
+      <p class="am-kicker">Mais aftermovies</p>
+      <div class="insta-nav am-nav">
+        <button type="button" class="dep-arrow am-arrow" data-dir="-1" aria-label="Aftermovies anteriores">←</button>
+        <button type="button" class="dep-arrow am-arrow" data-dir="1" aria-label="Próximos aftermovies">→</button>
+      </div>
+    </div>
+    <div class="insta-grid am-grid" id="am-grid">
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-casamento.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Casamento">
+          <img src="assets/img/am-casamento.jpg" class="video-cover" alt="Aftermovie Casamento com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Casamento</b><span>Casamento</span></div>
+      </article>
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-josepio.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Josepio">
+          <img src="assets/img/am-josepio.jpg" class="video-cover" alt="Aftermovie Josepio com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Josepio</b><span>Festa · Patrocínio/MG</span></div>
+      </article>
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-cafe-lounge.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Café Lounge">
+          <img src="assets/img/am-cafe-lounge.jpg" class="video-cover" alt="Aftermovie Café Lounge com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Café Lounge</b><span>Festa universitária</span></div>
+      </article>
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-zumbizeira-araguari.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Zumbizeira">
+          <img src="assets/img/am-zumbizeira-araguari.jpg" class="video-cover" alt="Aftermovie Zumbizeira com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Zumbizeira</b><span>Festa universitária · Araguari/MG</span></div>
+      </article>
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-fenacafe-2025.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Femcafé 2025">
+          <img src="assets/img/am-fenacafe-2025.jpg" class="video-cover" alt="Aftermovie Femcafé 2025 com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Femcafé 2025</b><span>Festival · Patrocínio/MG</span></div>
+      </article>
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-intercursos-uberaba.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Intercursos">
+          <img src="assets/img/am-intercursos-uberaba.jpg" class="video-cover" alt="Aftermovie Intercursos com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Intercursos</b><span>Festa universitária · Uberaba/MG</span></div>
+      </article>
+      <article class="insta-card am-card reveal">
+        <div class="insta-video-frame" data-video="assets/video/am-baile-do-caveirao.mp4" role="button" tabindex="0" aria-label="Reproduzir aftermovie Baile do Caveirão">
+          <img src="assets/img/am-baile-do-caveirao.jpg" class="video-cover" alt="Aftermovie Baile do Caveirão com DJ Matsukas" loading="lazy" width="720" height="1280">
+          <span class="video-shade"></span>
+          <span class="play-btn sm"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></span>
+        </div>
+        <div class="am-cap"><b>Baile do Caveirão</b><span>Festa</span></div>
+      </article>
     </div>
   </div>
 </section>
@@ -353,7 +455,7 @@
   <div class="container">
     <div class="sec-head sec-head-row">
       <div>
-        <p class="label reveal">07 — Instagram</p>
+        <p class="label reveal">08 — Instagram</p>
         <h2 class="h2 reveal insta-title">Melhores momentos da <em>Resenha do Tsukas.</em></h2>
       </div>
       <a href="https://www.instagram.com/matsukasdj/" target="_blank" rel="noopener" class="btn btn-line btn-sm reveal">@matsukasdj ↗</a>
@@ -439,7 +541,7 @@
   <div class="container">
     <div class="sec-head sec-head-row">
       <div>
-        <p class="label reveal">08 — Depoimentos</p>
+        <p class="label reveal">09 — Depoimentos</p>
         <h2 class="h2 reveal">Quem já viveu a pista <em>conta</em>.</h2>
       </div>
       <button type="button" class="btn btn-line btn-sm reveal" data-open-feedback>Deixar meu depoimento</button>
@@ -512,7 +614,7 @@
 <section id="processo" class="section processo">
   <div class="container">
     <div class="sec-head">
-      <p class="label reveal">09 — Como funciona</p>
+      <p class="label reveal">10 — Como funciona</p>
       <h2 class="h2 reveal">Do primeiro contato até a pista lotada.</h2>
     </div>
     <ol class="proc-grid">
@@ -529,7 +631,7 @@
   <div class="contato-bg" aria-hidden="true"><img src="assets/img/contato-bg.jpg" alt="" loading="lazy"></div>
   <div class="container contato-grid">
     <div class="contato-main">
-      <p class="label reveal">10 — Contato</p>
+      <p class="label reveal">11 — Contato</p>
       <h2 class="cta-title reveal">Bora levar o <em>Matsukas</em> pro seu evento?</h2>
       <p class="lead reveal">Repertório sob medida pra sua pista, do primeiro ao último minuto da festa. Fale com o Rezende, do Grupo Hub Music, que cuida da agenda do Matsukas.</p>
       <div class="cta-actions reveal">
@@ -548,8 +650,8 @@
         <a href="https://drive.google.com/drive/folders/1B8kekQtiSb4bdsu_wY83gSFZsUq39LRt?usp=drive_link" target="_blank" rel="noopener" class="doc-link">
           <span class="doc-ico">FOTOS</span><span><b>Press Kit</b><small>Fotos oficiais em alta</small></span><i>↗</i>
         </a>
-        <a href="https://drive.google.com/drive/folders/1-4yqXvgHiDzOvxZy8cGF80CT3FMaTFwS?usp=drive_link" target="_blank" rel="noopener" class="doc-link">
-          <span class="doc-ico">VÍDEO</span><span><b>Aftermovies</b><small>Vídeos dos shows</small></span><i>↗</i>
+        <a href="#aftermovies" class="doc-link">
+          <span class="doc-ico">VÍDEO</span><span><b>Aftermovies</b><small>Vídeos dos shows</small></span><i>↓</i>
         </a>
       </div>
     </div>
@@ -600,8 +702,8 @@
   <img id="lightbox-img" src="" alt="">
 </div>
 
-<script src="assets/js/script.js?v=20261207c"></script>
-<script src="assets/js/depoimentos.js?v=20261207c"></script>
-<script src="assets/js/orcamento.js?v=20261222"></script>
+<script src="assets/js/script.js?v=20261222b"></script>
+<script src="assets/js/depoimentos.js?v=20261222b"></script>
+<script src="assets/js/orcamento.js?v=20261222b"></script>
 </body>
 </html>

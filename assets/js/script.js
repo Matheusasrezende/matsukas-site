@@ -232,3 +232,32 @@ document.addEventListener("play", function(e){
   if (!e.target.closest || !e.target.closest(".insta-video-frame")) return;
   document.querySelectorAll(".insta-video-frame video").forEach(function(v){ if (v !== e.target) v.pause(); });
 }, true);
+/* Aftermovies: carrossel + botão "Assistir" */
+(function(){
+  var grid=document.getElementById("am-grid"); if(!grid) return;
+  var btns=document.querySelectorAll(".am-arrow");
+  function update(){
+    var max=grid.scrollWidth - grid.clientWidth - 2;
+    btns.forEach(function(b){ b.disabled = b.getAttribute("data-dir")==="-1" ? grid.scrollLeft<=2 : grid.scrollLeft>=max; });
+  }
+  btns.forEach(function(b){ b.addEventListener("click", function(){
+    var cards=grid.querySelectorAll(".am-card"); if(!cards.length) return;
+    var per = window.innerWidth > 900 ? 4 : (window.innerWidth > 600 ? 2 : 1);
+    var pos = function(i){ return cards[i].offsetLeft - cards[0].offsetLeft; };
+    var cur = 0;
+    for (var i=0;i<cards.length;i++){ if (pos(i) <= grid.scrollLeft + 5) cur = i; }
+    var next = Math.max(0, Math.min(cards.length-1, cur + per*parseInt(b.getAttribute("data-dir"),10)));
+    grid.scrollTo({ left: pos(next), behavior:"smooth" });
+  }); });
+  grid.addEventListener("scroll", function(){ window.requestAnimationFrame(update); }, { passive:true });
+  window.addEventListener("resize", update);
+  update();
+  document.querySelectorAll("[data-play]").forEach(function(b){
+    b.addEventListener("click", function(){
+      var f=document.getElementById(b.getAttribute("data-play")); if(!f) return;
+      var v=f.querySelector("video");
+      if (v) { v.play(); } else { f.click(); }
+      if (window.innerWidth <= 900) f.scrollIntoView({ behavior:"smooth", block:"center" });
+    });
+  });
+})();
