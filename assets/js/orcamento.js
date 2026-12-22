@@ -5,7 +5,7 @@
   "use strict";
   var form = document.getElementById("orcamento-rapido");
   if (!form) return;
-  var WHATS = "5534999838861";
+  var WHATS = "5534998418862";
   var msg = document.getElementById("q-msg");
   var data = form.elements.data;
 
@@ -80,7 +80,7 @@
     var p = f.data.value.split("-");
     var dataBR = p[2] + "/" + p[1] + "/" + p[0];
     var linhas = [
-      "Olá, Matsukas! Vim pelo site e quero um orçamento.",
+      "Olá, Rezende! Vim pelo site e quero um orçamento.",
       "",
       "Tipo de evento: " + f.tipo.value,
       "Data: " + dataBR
