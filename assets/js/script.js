@@ -1,3 +1,8 @@
+/* Proteção contra clickjacking: o site não abre dentro de moldura (iframe) de outro site */
+if (window.top !== window.self) {
+  try { window.top.location.replace(window.location.href); }
+  catch (e) { document.documentElement.style.display = "none"; }
+}
 (function () {
   "use strict";
 

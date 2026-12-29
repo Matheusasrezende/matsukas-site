@@ -39,7 +39,7 @@
       .catch(function () { if (st) st.textContent = ""; });
   }
   function fill(names) {
-    dl.innerHTML = names.map(function (n) { return '<option value="' + n.replace(/"/g, "&quot;") + '">'; }).join("");
+    dl.innerHTML = names.map(function (n) { return '<option value="' + String(n).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }) + '">'; }).join("");
     if (st) st.textContent = "";
   }
   function matchCity(u, typed) {
@@ -65,8 +65,7 @@
     if (!f.data.value || dataPassada) bad.push(f.data);
     var cidadeOk = null;
     if (cidade.value.trim()) {
-      cidadeOk = matchCity(uf.value, cidade.value);
-      if (!cidadeOk) bad.push(cidade);
+      cidadeOk = matchCity(uf.value, cidade.value) || cidade.value.trim().replace(/\s+/g, " ");
     }
     if (bad.length) {
       bad.forEach(function (el) { el.classList.add("invalid"); });
@@ -93,7 +92,14 @@
     }
     var ideia = f.ideia.value.trim().replace(/\s+\n/g, "\n");
     if (ideia) { linhas.push(""); linhas.push("Sobre a festa: " + ideia); }
-    window.open("https://wa.me/" + WHATS + "?text=" + encodeURIComponent(linhas.join("\n")), "_blank", "noopener");
+    var url = "https://wa.me/" + WHATS + "?text=" + encodeURIComponent(linhas.join("\n"));
+    if (msg) msg.textContent = "Abrindo o WhatsApp...";
+    // no celular (e nos navegadores do Instagram/WhatsApp) janela nova costuma ser bloqueada:
+    // abre na mesma aba, que leva direto pro app do WhatsApp
+    var celular = /Android|iPhone|iPad|iPod|Mobile|Instagram|FBAN|FBAV/i.test(navigator.userAgent);
+    if (celular) { window.location.href = url; return; }
+    var w = window.open(url, "_blank");
+    if (!w) window.location.href = url;   // bloqueador de pop-up: abre na mesma aba
   });
 
   // no topo já tem o card de orçamento: esconde o botão flutuante do WhatsApp enquanto ele aparece
